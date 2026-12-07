@@ -14,16 +14,10 @@ function jumpHandler() {
   // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
   designLink.classList.toggle('jump')
 }
-
 // Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
 // Dit is trouwens geen UIEvent, maar een AnimationEvent
 designLink.addEventListener('animationend', jumpHandler)
 
-
-
-
-// Ga zelf verder met de overige elementen, aan de hand van de instructies
-// Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
 // Stap 1: querySelector
 // let scaleLink = document.querySelector...
@@ -42,10 +36,16 @@ scaleLink.addEventListener('animationend', scaleHandler)
 
 
 // Stap 1: querySelector
-// let scaleLink = document.querySelector...
-
+// let andLink = document.querySelector...
+let andLink = document.querySelector('a[href="#and"]')
 // Stap 2: addEventListener
-// scaleLink.addEventListener...
-
+// andLink.addEventListener...
+andLink.addEventListener('click', andHandler)
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
-// scaleLink.classList.toggle...
+// andLink.classList.toggle...
+function andHandler() {
+  andLink.classList.toggle('and')
+}
+// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
+// Dit is trouwens geen UIEvent, maar een AnimationEvent
+andLink.addEventListener('animationend', andHandler)
