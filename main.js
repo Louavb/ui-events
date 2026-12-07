@@ -36,3 +36,16 @@ scaleLink.addEventListener('click', scaleHandler)
 function scaleHandler() {
   scaleLink.classList.toggle('scale')
 }
+// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
+// Dit is trouwens geen UIEvent, maar een AnimationEvent
+scaleLink.addEventListener('animationend', scaleHandler)
+
+
+// Stap 1: querySelector
+// let scaleLink = document.querySelector...
+
+// Stap 2: addEventListener
+// scaleLink.addEventListener...
+
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+// scaleLink.classList.toggle...
