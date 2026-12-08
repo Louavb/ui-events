@@ -13,12 +13,15 @@ body {
 
   margin: 2rem;
   padding: 0;
-  font-family: 'Open Sans', sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-size: 1rem;
   background: var(--secondary);
 }
-h1, h2, p, a {
-  color: var(--primary)
+h1,
+h2,
+p,
+a {
+  color: var(--primary);
 }
 li {
   font-size: 2em;
@@ -33,13 +36,13 @@ li {
     border-radius: var(--pill);
     font-weight: normal;
     text-decoration: none;
-    &:hover, &:focus {
+    &:hover,
+    &:focus {
       color: var(--primary);
       border-color: var(--primary);
     }
   }
 }
-
 
 /* UI Event Classes */
 
@@ -82,7 +85,6 @@ a[href="#design"] {
   }
 }
 
-
 /* Hieronder komen jouw animaties en stijlen */
 
 /* scale animatie on the Frontend link */
@@ -94,7 +96,8 @@ a[href="#design"] {
 }
 
 @keyframes scale {
-  0%, 100% {
+  0%,
+  100% {
     scale: 1;
   }
   50% {
@@ -111,10 +114,31 @@ a[href="#design"] {
 }
 
 @keyframes and {
-  0%, 100% {
+  0%,
+  100% {
     translate: 0;
   }
   50% {
     translate: 0 -100px;
+  }
+}
+
+/* double click on the Development link and shake */
+.shake {
+  animation-name: shake;
+  animation-timing-function: linear;
+  animation-duration: .1s;
+  animation-iteration-count: 50;
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25%, 75% {
+    transform: translateX(5px);
+  }
+  50% {
+    transform: translateX(-5px);
   }
 }
