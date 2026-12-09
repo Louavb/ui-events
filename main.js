@@ -58,3 +58,18 @@ function developmentHandler() {
   dblclick.classList.toggle('shake')
 }
 dblclick.addEventListener('animationend', developmentHandler)
+
+
+// Stap 1: querySelector
+let fix = document.querySelector('a[href="#fix"]')
+
+// Stap 2: addEventListener
+fix.addEventListener('mouseover', fixButton)
+
+function fixButton() {
+  fix.textContent = 'Herro'
+
+  setTimeout(() => {
+    fix.textContent = "Fix";
+  }, 1000);
+}
