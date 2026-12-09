@@ -73,3 +73,14 @@ function fixButton() {
     fix.textContent = "Fix";
   }, 1000);
 }
+
+// Stap 1: querySelector
+let the = document.querySelector('a[href="#the"]')
+// Stap 2: addEventListener
+the.addEventListener('mouseout', theButton)
+// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
+function theButton() {
+  the.classList.toggle('rotate')
+}
+
+the.addEventListener('animationend', theButton)

@@ -171,3 +171,19 @@ a[href="#sprint-5"]:focus {
     background-position: right top;
   }
 }
+
+.rotate {
+  animation-name: rotate;
+  animation-timing-function: linear;
+  animation-duration: .5s;
+  animation-iteration-count: 1;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotateX(0turn);
+  }
+  100% {
+    transform: rotateX(10turn);
+  }
+}
